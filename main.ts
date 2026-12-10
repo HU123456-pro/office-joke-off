@@ -2,7 +2,8 @@
 // Writes this entry's single-sentence office joke to /output/entry.txt.
 //
 // The joke: what a "quick sync" really is, and why HR preferred the shorter
-// name.
+// name. The humor is in the nested quote: the long, honest name is the one
+// that got rejected, which is exactly how office euphemisms are born.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
